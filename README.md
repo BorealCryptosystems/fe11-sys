@@ -1,5 +1,7 @@
 # Fe11-sys
 
+Source composition: **0.2.0** (under development), minimum Rust **1.81**.
+
 Raw Rust declarations translated from the OASIS PKCS#11 3.2 headers.
 The crate supplies C layouts, constants, and nullable unsafe function pointers.
 Applications use these declarations to implement native calls with explicit
@@ -52,7 +54,7 @@ See [original header comments](HEADER-NOTES.md) for their source context.
 
 ## Source organization and provenance
 
-Version 0.1.0 groups declarations into metadata, parameters, function-pointer
+The crate groups declarations into metadata, parameters, function-pointer
 types, tables, and constant families. The crate root reexports these declarations.
 Compile-time assertions compare Rust layouts with recorded native C layouts;
 they do not establish compatibility with every module using these headers.
@@ -69,7 +71,7 @@ licensing and source attribution, and [CONTRIBUTING.md](CONTRIBUTING.md) for mai
 
 ## API reference
 
-Browse the [Fe11-sys API reference](https://borealcryptosystems.github.io/fe11/0.1.0/api/fe11_sys/index.html)
+Browse the [Fe11-sys API reference](https://borealcryptosystems.github.io/fe11/0.2.0/api/fe11_sys/index.html)
 for PKCS#11 constants, C types and function tables. The
-[Fe11 How To guides](https://borealcryptosystems.github.io/fe11/0.1.0/library/docs/how-to/index.html)
+[Fe11 How To guides](https://borealcryptosystems.github.io/fe11/0.2.0/library/docs/how-to/index.html)
 cover module loading, sessions, cryptographic operations and PQC.

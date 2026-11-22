@@ -23202,7 +23202,7 @@
   ],
   "package": {
     "name": "fe11-sys",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "scope": "Header and declaration provenance; not a module ABI certification."
 }

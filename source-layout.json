@@ -1,5 +1,5 @@
 {
-  "composition_version": "0.1.0",
+  "composition_version": "0.2.0",
   "declarations": [
     {
       "profile": "x86_64-pc-windows-msvc",
