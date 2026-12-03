@@ -1,6 +1,6 @@
 # Fe11-sys
 
-Source composition: **0.2.0** (under development), minimum Rust **1.81**.
+Version **0.2.0**, minimum Rust **1.81**.
 
 Raw Rust declarations translated from the OASIS PKCS#11 3.2 headers.
 The crate supplies C layouts, constants, and nullable unsafe function pointers.
@@ -31,8 +31,20 @@ transfer ownership. Secret buffers remain the caller's responsibility.
 
 Function tables for 2.40, 3.0, and 3.2 are distinct. Negotiate an interface and check
 its version before accessing fields; a Rust table type does not authorize reading
-a longer native table. A declared function or mechanism does not establish module
-support. Check optional pointers before calling them.
+a longer native table. In particular, do not form `&CK_FUNCTION_LIST_3_2`
+just to inspect the version of an unknown or shorter table: that reference would
+already require the entire Rust type to be valid.
+
+Keep the returned table as a raw pointer while establishing its layout. Check the
+native return code and pointer, retain the module image and establish readable
+storage for the version prefix. Read only that prefix with an operation respecting
+its alignment. Select a supported table layout only after the interface contract
+and module's ABI establish that the corresponding fields exist. A version value
+alone cannot make an invalid pointer or truncated allocation safe. Access a field
+only within that established layout, and check its nullable function pointer
+before calling it. The caller also coordinates table lifetime against finalization.
+
+A declared function or mechanism does not establish module support.
 
 Structures do not acquire blanket Copy, Clone, Debug, or Default implementations.
 Initialize every field explicitly; a zeroed representation is not assumed to be
@@ -71,7 +83,9 @@ licensing and source attribution, and [CONTRIBUTING.md](CONTRIBUTING.md) for mai
 
 ## API reference
 
-Browse the [Fe11-sys API reference](https://borealcryptosystems.github.io/fe11/0.2.0/api/fe11_sys/index.html)
-for PKCS#11 constants, C types and function tables. The
+Generate the matching reference with `cargo doc --no-deps` and open
+`target/doc/fe11_sys/index.html` for PKCS#11 constants, C types and function tables.
+The [documentation website](https://borealcryptosystems.github.io/fe11/) retains
+references for published versions. The
 [Fe11 How To guides](https://borealcryptosystems.github.io/fe11/0.2.0/library/docs/how-to/index.html)
 cover module loading, sessions, cryptographic operations and PQC.

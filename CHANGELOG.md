@@ -1,7 +1,8 @@
 # Changelog
 
-## 0.2.0 — Unreleased
+## 0.2.0 — 2026-12-02
 
+- Clarify raw-pointer table negotiation before forming a full Rust reference.
 - Align the package and composition metadata with the Fe11 0.2.0 component set.
 - Preserve the PKCS#11 declarations, ABI profiles, upstream header identities and
   generator provenance from 0.1.0. No binding regeneration is required.

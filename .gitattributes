@@ -1,0 +1,4 @@
+
+# Preserve sealed distribution and documentation identities on every platform.
+/distribution/** -text
+/docs/site-manifest.json -text
