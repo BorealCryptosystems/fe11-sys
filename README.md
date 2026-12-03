@@ -83,9 +83,8 @@ licensing and source attribution, and [CONTRIBUTING.md](CONTRIBUTING.md) for mai
 
 ## API reference
 
-Generate the matching reference with `cargo doc --no-deps` and open
-`target/doc/fe11_sys/index.html` for PKCS#11 constants, C types and function tables.
-The [documentation website](https://borealcryptosystems.github.io/fe11/) retains
-references for published versions. The
+Browse the [0.2.0 API reference](https://borealcryptosystems.github.io/fe11/0.2.0/api/fe11_sys/index.html)
+for PKCS#11 constants, C types and function tables. To generate it locally, use
+`cargo doc --no-deps` and open `target/doc/fe11_sys/index.html`. The
 [Fe11 How To guides](https://borealcryptosystems.github.io/fe11/0.2.0/library/docs/how-to/index.html)
 cover module loading, sessions, cryptographic operations and PQC.
