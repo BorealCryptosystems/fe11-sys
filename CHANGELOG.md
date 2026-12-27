@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.1 — Unreleased
+## 0.3.0 — Unreleased
 
 - Raise the source minimum Rust version to 1.87. PKCS#11 declarations,
   layouts and original generator provenance remain unchanged.

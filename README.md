@@ -1,6 +1,6 @@
 # Fe11-sys
 
-Version **0.2.1** requires **Rust 1.87**.
+Version **0.3.0** requires **Rust 1.87**.
 
 Raw Rust declarations translated from the OASIS PKCS#11 3.2 headers.
 The crate supplies C layouts, constants, and nullable unsafe function pointers.
@@ -83,8 +83,8 @@ licensing and source attribution, and [CONTRIBUTING.md](CONTRIBUTING.md) for mai
 
 ## API reference
 
-Browse the [0.2.1 API reference](https://borealcryptosystems.github.io/fe11/0.2.1/api/fe11_sys/index.html)
+Browse the [0.3.0 API reference](https://borealcryptosystems.github.io/fe11/0.3.0/api/fe11_sys/index.html)
 for PKCS#11 constants, C types and function tables. To generate it locally, use
 `cargo doc --no-deps` and open `target/doc/fe11_sys/index.html`. The
-[Fe11 How To guides](https://borealcryptosystems.github.io/fe11/0.2.1/library/docs/how-to/index.html)
+[Fe11 How To guides](https://borealcryptosystems.github.io/fe11/0.3.0/library/docs/how-to/index.html)
 cover module loading, sessions, cryptographic operations and PQC.
