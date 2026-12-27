@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 — Unreleased
+
+- Raise the source minimum Rust version to 1.87. PKCS#11 declarations,
+  layouts and original generator provenance remain unchanged.
+
 ## 0.2.0 — 2026-12-02
 
 - Clarify raw-pointer table negotiation before forming a full Rust reference.

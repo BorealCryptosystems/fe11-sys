@@ -1,11 +1,11 @@
 # Fe11-sys
 
-Version **0.2.0**, minimum Rust **1.81**.
+Version **0.2.1** requires **Rust 1.87**.
 
 Raw Rust declarations translated from the OASIS PKCS#11 3.2 headers.
 The crate supplies C layouts, constants, and nullable unsafe function pointers.
 Applications use these declarations to implement native calls with explicit
-resource ownership and module loading. Rust 1.81 and edition 2021 are required;
+resource ownership and module loading. Rust 1.87 and edition 2021 are required;
 the generated declarations are included in the crate.
 
 ## Supported ABI profiles
@@ -75,7 +75,7 @@ they do not establish compatibility with every module using these headers.
 and constant origins. [source-layout.json](source-layout.json) records declaration
 hashes and their locations. Together they document the origin and organization of the declarations.
 
-Build with `cargo +1.81.0 build --release` on a supported target. Generate the public API reference with cargo doc --no-deps and open
+Build with `cargo +1.87.0 build --release` on a supported target. Generate the public API reference with cargo doc --no-deps and open
 target/doc/fe11_sys/index.html. Report security concerns privately to security@borealcryptosystems.com.
 
 See [LICENSE](LICENSE), [COPYRIGHT](COPYRIGHT), and [NOTICE.txt](NOTICE.txt) for
